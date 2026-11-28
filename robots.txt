@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://mattgalles.github.io/sitemap.xml
+Sitemap: https://mattgalles.github.io/mattgalles/sitemap.xml
