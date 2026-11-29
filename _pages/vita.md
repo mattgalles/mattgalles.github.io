@@ -1,8 +1,8 @@
 ---
 layout: page
-permalink: /service/
-title: Service
-description: Teaching, mentoring, and professional service.
+permalink: /cv/
+title: CV
+description: Positions, education, teaching, mentoring, and professional service.
 nav: true
 nav_order: 2
 ---
@@ -21,6 +21,21 @@ nav_order: 2
   .cv-list .cv-what { flex: 1 1 28rem; min-width: 0; }
   .cv-list .cv-when { flex: none; color: var(--global-text-color-light); white-space: nowrap; }
 </style>
+
+### Positions
+
+<ul class="cv-list">
+  <li><span class="cv-what"><strong>Assistant Research Professor</strong>, Penn State, State College, PA.</span><span class="cv-when">2025–present</span></li>
+  <li><span class="cv-what"><strong>Research Aerospace Engineer</strong>, Structural Acoustics Branch, NASA Langley Research Center, Hampton, VA. Acoustic liners for turbofan engines, eVTOL cabin noise reduction, and management of the Structural Acoustic Loads and Transmission (SALT) facility.</span><span class="cv-when">2017–2025</span></li>
+  <li><span class="cv-what"><strong>Test Engineer II</strong>, Research &amp; Development Test Group, Liebherr Mining Equipment Newport News Co., Newport News, VA.</span><span class="cv-when">2015–2017</span></li>
+</ul>
+
+### Education
+
+<ul class="cv-list">
+  <li><span class="cv-what"><strong>M.S. in Mechanical Engineering</strong>, Old Dominion University. Thesis: <em>Reducing the Noise Impact of Unmanned Aerial Vehicles by Flight Control System Augmentation</em>.</span><span class="cv-when">2019</span></li>
+  <li><span class="cv-what"><strong>B.S. in Mechanical Engineering</strong>, Old Dominion University. Concentration in Mechanical Systems &amp; Design; minor in Engineering Management.</span><span class="cv-when">2014</span></li>
+</ul>
 
 ### Teaching
 
