@@ -108,8 +108,8 @@ nav_order: 2
 </div>
 
 <div class="cv-entry">
-  <div class="cv-row"><span class="cv-title">Graduate Teaching Assistant, Dept. of Mechanical &amp; Aerospace Engineering</span><span>Spring 2019</span></div>
-  <div class="cv-row"><span class="cv-org">Old Dominion University</span><span>Norfolk, VA</span></div>
+  <div class="cv-row"><span class="cv-title">Graduate Teaching Assistant, MAE 538: Applied Analog &amp; Digital Control Systems</span><span>Spring 2019</span></div>
+  <div class="cv-row"><span class="cv-org">Old Dominion University, Dept. of Mechanical &amp; Aerospace Engineering</span><span>Norfolk, VA</span></div>
   <ul>
     <li>Prepared and led laboratory sessions on data acquisition, system identification, and real-time control using MATLAB Simulink and analog computers.</li>
   </ul>
