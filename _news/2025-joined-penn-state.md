@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Joined Penn State as an Assistant Research Professor, after eight years at NASA Langley Research Center.
+Joined Penn State as an Assistant Research Professor.
