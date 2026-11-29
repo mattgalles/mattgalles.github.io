@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /cv/
-title: Curriculum Vitae
+title: CV
 description: Positions, education, teaching, mentoring, and professional service.
 nav: true
 nav_order: 2
@@ -79,11 +79,19 @@ nav_order: 2
 <h3>Education</h3>
 
 <div class="cv-entry">
+  <div class="cv-row"><span class="cv-title">Ph.D. in Acoustics</span><span>Anticipated May 2028</span></div>
+  <div class="cv-row"><span class="cv-org">The Pennsylvania State University</span><span>University Park, PA</span></div>
+  <ul>
+    <li>Advisor: Dr. Eric Greenwood</li>
+  </ul>
+</div>
+
+<div class="cv-entry">
   <div class="cv-row"><span class="cv-title">M.S. in Mechanical Engineering</span><span>Aug 2019</span></div>
   <div class="cv-row"><span class="cv-org">Old Dominion University</span><span>Norfolk, VA</span></div>
   <ul>
     <li>Thesis: <em>Reducing the Noise Impact of Unmanned Aerial Vehicles by Flight Control System Augmentation</em></li>
-    <li>Committee: Brett Newman, Noah Schiller, and Thomas Alberts</li>
+    <li>Committee: Dr. Brett Newman, Dr. Noah Schiller, and Dr. Thomas Alberts</li>
   </ul>
 </div>
 
