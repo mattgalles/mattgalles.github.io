@@ -244,6 +244,14 @@ exclude:
   - package.json
   - package-lock.json
   - _pages/about_einstein.md
+  - _pages/blog.md
+  - _pages/books.md
+  - _pages/cv.md
+  - _pages/dropdown.md
+  - _pages/plugins.md
+  - _pages/profiles.md
+  - _pages/projects.md
+  - _pages/repositories.md
   - purgecss.config.js
   - README.md
   - readme_preview/
@@ -307,6 +315,24 @@ defaults:
       path: "assets"
     values:
       sitemap: false
+  # Template sample content kept in the repo for reference but not published.
+  # A new post or project can override this with `published: true` in its front matter.
+  - scope:
+      path: "_posts"
+    values:
+      published: false
+  - scope:
+      path: "_projects"
+    values:
+      published: false
+  - scope:
+      path: "_books"
+    values:
+      published: false
+  - scope:
+      path: "_teachings"
+    values:
+      published: false
 
 sass:
   style: compressed
