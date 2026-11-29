@@ -62,10 +62,11 @@ nav_order: 2
 </div>
 
 <div class="cv-entry">
-  <div class="cv-row"><span class="cv-title">Test Engineer II, Research &amp; Development Test Group</span><span>Jan 2015 – May 2017</span></div>
+  <div class="cv-row"><span class="cv-title">Test Engineer II (HIL Systems), Research &amp; Development Test Group</span><span>Jan 2015 – May 2017</span></div>
   <div class="cv-row"><span class="cv-org">Liebherr Mining Equipment Newport News Co.</span><span>Newport News, VA</span></div>
   <ul>
-    <li>Managed the hardware-in-the-loop (HIL) laboratory and implemented HIL testing that reduced software release testing costs by 63%.</li>
+    <li>Managed the hardware-in-the-loop (HIL) laboratory and implemented HIL testing of mining truck software releases that reduced release testing costs by 63%.</li>
+    <li>Built Simulink plant models, designed new HIL systems and subsystems, wrote automated tests in dSPACE AutomationDesk, and developed virtual instrumentation in ControlDesk.</li>
   </ul>
 </div>
 
