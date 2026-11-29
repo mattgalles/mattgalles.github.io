@@ -21,11 +21,11 @@ cards:
     link_text: Publications
   - title: Teaching & mentoring
     text: Guest lectures in AERSP 511 on turbomachinery noise; mentoring undergraduate researchers.
-    url: /teaching/
+    url: /service/
     link_text: Teaching
   - title: Service
     text: Session chairing at AIAA/CEAS Aeroacoustics and ASA meetings; AIAA Hampton Roads Section leadership.
-    url: /teaching/
+    url: /service/
     link_text: Service
 
 selected_papers: true # papers marked selected = {true} in _bibliography/papers.bib
@@ -42,4 +42,4 @@ latest_posts:
 
 I'm an Assistant Research Professor at Penn State, where I work on acoustic liners, impedance modeling, and duct acoustics.
 
-Before joining Penn State in 2025, I spent eight years as a research aerospace engineer in the Applied Acoustics Branch at NASA Langley Research Center, where I started as a NASA Pathways intern. There I worked on acoustic liners for turbofan engines and cabin noise reduction for eVTOL aircraft, and managed the Structural Acoustic Loads and Transmission (SALT) facility. I am also a member of the [Penn State Aeroacoustics Lab](https://aeroacoustics.psu.edu).
+Before joining Penn State in 2025, I spent eight years as a research aerospace engineer in the Structural Acoustics Branch at NASA Langley Research Center, where I started as a NASA Pathways intern. There I worked on acoustic liners for turbofan engines and cabin noise reduction for eVTOL aircraft, and managed the Structural Acoustic Loads and Transmission (SALT) facility. I am also a member of the [Penn State Aeroacoustics Lab](https://aeroacoustics.psu.edu).
