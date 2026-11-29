@@ -10,7 +10,7 @@ banner: banner-mode.svg
 banner_alt: Pressure field of a spinning duct mode
 
 profile:
-  image: headshot-placeholder.svg # replace with your headshot, e.g. headshot.jpg in assets/img/
+  image: headshot.jpg
 
 statement: I study how aircraft engine noise travels through ducts, and how to absorb it.
 
@@ -42,4 +42,4 @@ latest_posts:
 
 I'm an Assistant Research Professor at Penn State, where I work on acoustic liners, impedance modeling, and duct acoustics.
 
-Before joining Penn State in 2025, I spent eight years as a research aerospace engineer in the Structural Acoustics Branch at NASA Langley Research Center, where I started as a NASA Pathways intern. There I worked on acoustic liners for turbofan engines and cabin noise reduction for eVTOL aircraft, and managed the Structural Acoustic Loads and Transmission (SALT) facility. I am also a member of the [Penn State Aeroacoustics Lab](https://aeroacoustics.psu.edu).
+Before joining Penn State in 2025, I spent eight years as a research aerospace engineer in the Structural Acoustics Branch at NASA Langley Research Center, where I started as a NASA Pathways intern. There I worked on acoustic liners for turbofan engines and cabin noise reduction for eVTOL aircraft, and managed the Structural Acoustics Loads and Transmission (SALT) facility. I am also a member of the [Penn State Aeroacoustics Lab](https://aeroacoustics.psu.edu).
