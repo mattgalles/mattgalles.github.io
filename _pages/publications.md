@@ -15,8 +15,10 @@ nav_order: 1
 
 <style>
   /* pubs-wide: the publication list gets more room than the rest of the site (930px),
-     which keeps long citations on fewer lines. Other pages keep the narrower width for readable prose. */
-  .container[role="main"] { max-width: 1140px; }
+     which keeps long citations on fewer lines. The menu bar and footer widen with it so everything lines up. Other pages keep the narrower width for readable prose. */
+  .container[role="main"],
+  header .navbar .container,
+  footer .container { max-width: 1140px; }
 </style>
 
 {% include bib_search.liquid %}
