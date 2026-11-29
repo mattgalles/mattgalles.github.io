@@ -1,34 +1,45 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Assistant Research Professor · Penn State
+
+# Banner across the top: any image in assets/img/ (wide, ~1200×280 or larger).
+# Swap in your own photo later, e.g. banner: chamber.jpg
+banner: banner-mode.svg
+banner_alt: Pressure field of a spinning duct mode
 
 profile:
-  align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+  image: headshot-placeholder.svg # replace with your headshot, e.g. headshot.jpg in assets/img/
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+statement: I study how aircraft engine noise travels through ducts, and how to absorb it.
+
+cards:
+  - title: Research
+    text: Acoustic liners, impedance modeling, duct acoustics, and the facilities used to measure them.
+    url: /publications/
+    link_text: Publications
+  - title: Teaching & mentoring
+    text: Guest lectures in AERSP 511 on turbomachinery noise; mentoring undergraduate researchers.
+    url: /teaching/
+    link_text: Teaching
+  - title: Service
+    text: Session chairing at AIAA/CEAS Aeroacoustics and ASA meetings; AIAA Hampton Roads Section leadership.
+    url: /teaching/
+    link_text: Service
+
+selected_papers: true # papers marked selected = {true} in _bibliography/papers.bib
+social: true
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: true
+  scrollable: true
+  limit: 5
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I'm an Assistant Research Professor at Penn State, where I work on acoustic liners, impedance modeling, and duct acoustics.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
-
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+Before joining Penn State in 2025, I spent eight years as a research aerospace engineer in the Applied Acoustics Branch at NASA Langley Research Center, where I started as a NASA Pathways intern. There I worked on acoustic liners for turbofan engines and cabin noise reduction for eVTOL aircraft, and managed the Structural Acoustic Loads and Transmission (SALT) facility. I am also a member of the [Penn State Aeroacoustics Lab](https://aeroacoustics.psu.edu).

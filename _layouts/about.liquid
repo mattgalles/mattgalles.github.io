@@ -1,0 +1,171 @@
+---
+layout: default
+---
+{% comment %}
+  Custom home page layout (overrides the al-folio theme's about layout).
+  Banner + overlapping headshot + profile links + statement + cards.
+  Everything is configured in the front matter of _pages/about.md.
+{% endcomment %}
+<style>
+  .mg-profile { margin-top: 0.5rem; }
+  .mg-banner {
+    height: 200px;
+    border-radius: 12px;
+    background-color: var(--global-theme-color);
+    background-size: cover;
+    background-position: center;
+  }
+  .mg-id {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 0.75rem 1.25rem;
+    margin-top: -56px;
+    padding: 0 1.25rem;
+  }
+  .mg-avatar {
+    width: 128px;
+    height: 128px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--global-bg-color);
+    background: var(--global-bg-color);
+    flex: none;
+  }
+  .mg-name {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 600;
+    line-height: 1.15;
+    color: var(--global-text-color);
+  }
+  .mg-role { margin: 0.15rem 0 0.4rem; color: var(--global-text-color-light); }
+  .mg-links { margin: 0.75rem 0 0; }
+  .mg-links .contact-icons { text-align: left; font-size: 1.6rem; }
+  .mg-links .contact-icons a { margin-right: 0.6rem; }
+  .mg-statement {
+    font-size: 1.35rem;
+    font-weight: 500;
+    line-height: 1.35;
+    margin: 1.5rem 0 0.75rem;
+    color: var(--global-text-color);
+  }
+  .mg-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    margin: 1.5rem 0 0.5rem;
+  }
+  .mg-card {
+    border: 1px solid var(--global-divider-color);
+    border-radius: 10px;
+    overflow: hidden;
+    background: var(--global-card-bg-color);
+    display: flex;
+    flex-direction: column;
+  }
+  .mg-card img { width: 100%; height: 130px; object-fit: cover; display: block; }
+  .mg-card-body { padding: 0.9rem 1rem 1rem; }
+  .mg-card h3 { font-size: 1.1rem; font-weight: 600; margin: 0 0 0.3rem; }
+  .mg-card p { font-size: 0.95rem; margin: 0; color: var(--global-text-color); }
+  .mg-card a.mg-more { display: inline-block; margin-top: 0.5rem; font-size: 0.95rem; }
+  .mg-profile h2 { margin-top: 2rem; }
+  @media (max-width: 576px) {
+    .mg-banner { height: 140px; }
+    .mg-avatar { width: 104px; height: 104px; }
+    .mg-id { margin-top: -48px; padding: 0 0.5rem; }
+    .mg-name { font-size: 1.6rem; }
+  }
+</style>
+
+<div class="post mg-profile">
+  {% if page.banner %}
+    {% assign banner_path = page.banner | prepend: '/assets/img/' | relative_url %}
+    <div class="mg-banner" style="background-image: url('{{ banner_path }}')" role="img" aria-label="{{ page.banner_alt | default: 'Banner image' }}"></div>
+  {% else %}
+    <div class="mg-banner" aria-hidden="true"></div>
+  {% endif %}
+
+  <header class="mg-id">
+    {% if page.profile and page.profile.image %}
+      <img
+        class="mg-avatar"
+        src="{{ page.profile.image | prepend: '/assets/img/' | relative_url }}"
+        alt="Photo of {{ site.first_name }} {{ site.last_name }}"
+      >
+    {% endif %}
+    <div>
+      <h1 class="mg-name">
+        {% if site.title == 'blank' %}
+          {{ site.first_name }} {% if site.middle_name %}{{ site.middle_name }} {% endif %}{{ site.last_name }}
+        {% else %}
+          {{ site.title }}
+        {% endif %}
+      </h1>
+      {% if page.subtitle %}<p class="mg-role">{{ page.subtitle }}</p>{% endif %}
+    </div>
+  </header>
+
+  {% if page.social %}
+    <div class="mg-links">
+      <div class="contact-icons">{% social_links %}</div>
+    </div>
+  {% endif %}
+
+  <article>
+    {% if page.statement %}
+      <p class="mg-statement">{{ page.statement }}</p>
+    {% endif %}
+
+    <div class="clearfix">{{ content }}</div>
+
+    {% if page.cards %}
+      <div class="mg-cards">
+        {% for card in page.cards %}
+          <div class="mg-card">
+            {% if card.image %}
+              <img src="{{ card.image | prepend: '/assets/img/' | relative_url }}" alt="{{ card.image_alt | default: card.title }}" loading="lazy">
+            {% endif %}
+            <div class="mg-card-body">
+              <h3>{{ card.title }}</h3>
+              <p>{{ card.text }}</p>
+              {% if card.url %}
+                <a class="mg-more" href="{{ card.url | relative_url }}">{{ card.link_text | default: 'Read more' }} →</a>
+              {% endif %}
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+    {% endif %}
+
+    <!-- News -->
+    {% if page.announcements and page.announcements.enabled %}
+      <h2>
+        <a href="{{ '/news/' | relative_url }}" style="color: inherit">News</a>
+      </h2>
+      {% include news.liquid limit=true %}
+    {% endif %}
+
+    <!-- Latest posts -->
+    {% if page.latest_posts and page.latest_posts.enabled %}
+      <h2>
+        <a href="{{ '/blog/' | relative_url }}" style="color: inherit">Latest posts</a>
+      </h2>
+      {% include latest_posts.liquid %}
+    {% endif %}
+
+    <!-- Selected papers -->
+    {% if page.selected_papers %}
+      <h2>
+        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">Selected publications</a>
+      </h2>
+      {% include selected_papers.liquid %}
+    {% endif %}
+
+    {% if page.social and site.contact_note %}
+      <div class="social">
+        <div class="contact-note">{{ site.contact_note }}</div>
+      </div>
+    {% endif %}
+  </article>
+</div>
