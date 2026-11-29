@@ -22,7 +22,7 @@ cards:
   - title: Teaching & mentoring
     text: Guest lectures in AERSP 511 on turbomachinery noise; mentoring undergraduate researchers.
     url: /service/
-    link_text: Teaching
+    link_text: Service
   - title: Service
     text: Session chairing at AIAA/CEAS Aeroacoustics and ASA meetings; AIAA Hampton Roads Section leadership.
     url: /service/
