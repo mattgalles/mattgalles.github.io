@@ -1,7 +1,8 @@
 ---
 layout: page
 permalink: /cv/
-title: CV
+title: Curriculum Vitae
+nav_title: CV
 description: Positions, education, teaching, mentoring, and professional service.
 nav: true
 nav_order: 2
