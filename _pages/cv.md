@@ -99,16 +99,20 @@ nav_order: 2
 <h3>Teaching</h3>
 
 <div class="cv-entry">
+  <div class="cv-row"><span class="cv-title">Guest Lecturer, AERSP 511: Aerodynamically Induced Noise</span><span>Spring 2026</span></div>
+  <div class="cv-row"><span class="cv-org">The Pennsylvania State University, Dept. of Aerospace Engineering</span><span>University Park, PA</span></div>
+  <ul>
+    <li>Delivered a three-lecture series on turbomachinery noise generation, propagation, and noise control.</li>
+  </ul>
+</div>
+
+<div class="cv-entry">
   <div class="cv-row"><span class="cv-title">Graduate Teaching Assistant, Dept. of Mechanical &amp; Aerospace Engineering</span><span>Spring 2019</span></div>
   <div class="cv-row"><span class="cv-org">Old Dominion University</span><span>Norfolk, VA</span></div>
   <ul>
     <li>Prepared and led laboratory sessions on data acquisition, system identification, and real-time control using MATLAB Simulink and analog computers.</li>
   </ul>
 </div>
-
-<ul class="cv-list">
-  <li class="cv-row"><span><span class="cv-title">AERSP 511, Aerodynamically Induced Noise</span>, Penn State. Three-lecture guest series on turbomachinery noise generation, propagation, and noise control.</span><span></span></li>
-</ul>
 
 <h3>Mentoring</h3>
 
