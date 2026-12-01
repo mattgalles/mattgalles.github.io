@@ -16,7 +16,9 @@
         {% endif %}
         {% for item in news limit: news_limit %}
           <tr>
-            <th scope="row" style="width: 119px">{{ item.date | date: '%b %Y' }}</th>
+            <th scope="row" style="width: 119px">
+              {%- if item.display_date -%}{{ item.display_date }}{%- else -%}{{ item.date | date: '%b %Y' }}{%- endif -%}
+            </th>
             <td>
               {% if item.inline %}
                 {{ item.content | remove: '<p>' | remove: '</p>' | emojify }}
