@@ -1,0 +1,321 @@
+/*******************************************************************************
+ * Themes (local override of al_folio_core _sass/_themes.scss)
+ * Unified Penn State Nittany Navy (light) & Pugh Blue (dark) palette,
+ * non-jarring theme-matched footer, and site-wide navbar/heading polish.
+ ******************************************************************************/
+
+:root {
+  color-scheme: light;
+  --global-bg-color: #ffffff;
+  --global-code-bg-color: rgba(30, 64, 124, 0.06);
+  --global-text-color: #0f172a;
+  --global-text-color-light: #475467; /* darker grey: 7.7:1 on white, crisper with light-weight text */
+  --global-theme-color: #1e407c;
+  --global-hover-color: #0e6ba8;
+  --global-hover-text-color: #ffffff;
+  --global-footer-bg-color: #f8fafc;
+  --global-footer-text-color: #475467;
+  --global-footer-link-color: #1e407c;
+  --global-distill-app-color: #556275;
+  --global-divider-color: rgba(30, 64, 124, 0.13);
+  --global-card-bg-color: #f8fafc;
+  --global-highlight-color: #b71c1c;
+  --global-back-to-top-bg-color: rgba(15, 23, 42, 0.45);
+  --global-back-to-top-text-color: #ffffff;
+
+  --global-newsletter-bg-color: #ffffff;
+  --global-newsletter-text-color: #0f172a;
+
+  --global-tip-block: #42b983;
+  --global-tip-block-bg: #e2f5ec;
+  --global-tip-block-text: #215d42;
+  --global-tip-block-title: #359469;
+  --global-warning-block: #e7c000;
+  --global-warning-block-bg: #fff8d8;
+  --global-warning-block-text: #6b5900;
+  --global-warning-block-title: #b29400;
+  --global-danger-block: #c00;
+  --global-danger-block-bg: #ffe0e0;
+  --global-danger-block-text: #600;
+  --global-danger-block-title: #c00;
+
+  #light-toggle-system {
+    display: inline-block;
+  }
+
+  #light-toggle-dark {
+    display: none;
+  }
+
+  #light-toggle-light {
+    display: none;
+  }
+}
+
+:root {
+  --mg-badge-bg: rgba(30, 64, 124, 0.09);
+  --mg-badge-text: #1e407c;
+  --mg-badge-border: rgba(30, 64, 124, 0.2);
+  --mg-heading-color: #1e407c; /* Nittany Navy */
+}
+
+html[data-theme="dark"] {
+  --mg-badge-bg: rgba(110, 181, 229, 0.16);
+  --mg-badge-text: #96bee6;
+  --mg-badge-border: rgba(150, 190, 230, 0.28);
+  --mg-heading-color: var(--global-text-color);
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --global-bg-color: #14171c;
+  --global-code-bg-color: #1e242d;
+  --global-text-color: #edf1f7;
+  --global-text-color-light: #98a4b5;
+  --global-theme-color: #6eb5e5;
+  --global-hover-color: #96bee6;
+  --global-hover-text-color: #ffffff;
+  --global-footer-bg-color: #101318;
+  --global-footer-text-color: #8c98a9;
+  --global-footer-link-color: #edf1f7;
+  --global-distill-app-color: #edf1f7;
+  --global-divider-color: rgba(150, 190, 230, 0.14);
+  --global-card-bg-color: #1b2028;
+  --global-highlight-color: #b71c1c;
+  --global-back-to-top-bg-color: rgba(150, 190, 230, 0.25);
+  --global-back-to-top-text-color: #edf1f7;
+
+  --global-newsletter-bg-color: #1b2028;
+  --global-newsletter-text-color: #edf1f7;
+
+  --global-tip-block: #42b983;
+  --global-tip-block-bg: #215d42;
+  --global-tip-block-text: #beffe2;
+  --global-tip-block-title: #e2f5ec;
+  --global-warning-block: #e7c000;
+  --global-warning-block-bg: #6b5900;
+  --global-warning-block-text: #fff2af;
+  --global-warning-block-title: #fff8d8;
+  --global-danger-block: #c00;
+  --global-danger-block-bg: #600;
+  --global-danger-block-text: #ffb9b9;
+  --global-danger-block-title: #ffe0e0;
+}
+
+html[data-theme-setting="dark"] {
+  #light-toggle-system {
+    display: none;
+  }
+
+  #light-toggle-dark {
+    display: inline-block;
+  }
+
+  #light-toggle-light {
+    display: none;
+  }
+}
+
+html[data-theme-setting="light"] {
+  #light-toggle-system {
+    display: none;
+  }
+
+  #light-toggle-dark {
+    display: none;
+  }
+
+  #light-toggle-light {
+    display: inline-block;
+  }
+}
+
+/*******************************************************************************
+ * Site-wide layout polish
+ ******************************************************************************/
+
+/* Align navbar width to main content grid and use frosted translucency */
+nav.navbar.navbar-light {
+  opacity: 1;
+  background-color: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+html[data-theme="dark"] nav.navbar.navbar-light {
+  background-color: rgba(20, 23, 28, 0.84);
+}
+
+nav.navbar > .container {
+  max-width: var(--max-content-width, 930px);
+}
+
+/* Harmonize subpage H1 weight with the homepage .mg-name heading */
+.post-header .post-title {
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+/* Subtle static footer styling */
+footer.sticky-bottom {
+  background-color: var(--global-footer-bg-color);
+  border-top: 1px solid var(--global-divider-color);
+  color: var(--global-footer-text-color);
+  padding: 0.85rem 0;
+  font-size: 0.75rem;
+}
+
+footer.sticky-bottom .container {
+  max-width: var(--max-content-width, 930px);
+  color: var(--global-footer-text-color);
+}
+
+footer.sticky-bottom a {
+  color: var(--global-footer-link-color);
+}
+
+footer.sticky-bottom a:hover {
+  color: var(--global-theme-color);
+  text-decoration: none;
+}
+
+/*******************************************************************************
+ * Publication list polish (home page and /publications/)
+ * The `body` prefix outranks al_folio_core's _publications.scss, which loads later.
+ ******************************************************************************/
+
+body .publications ol.bibliography li {
+  margin-bottom: 0;
+  padding: 1rem 0;
+
+  & + li {
+    border-top: 1px solid var(--global-divider-color);
+  }
+
+  .abbr abbr.badge {
+    max-width: max-content; /* Tailwind's layered w-100 beats width: auto */
+    padding: 0.2rem 0.6rem;
+    border: 1px solid var(--mg-badge-border);
+    border-radius: 6px !important;
+    background-color: var(--mg-badge-bg);
+    color: var(--mg-badge-text) !important;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+
+    a {
+      color: inherit;
+    }
+  }
+
+  .title {
+    font-weight: 500;
+    font-size: 1.05rem;
+    line-height: 1.35;
+    margin-bottom: 0.2rem;
+  }
+
+  .author {
+    color: var(--global-text-color-light);
+
+    > em {
+      color: var(--global-text-color);
+      border-bottom: 0;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+  }
+
+  .periodical {
+    color: var(--global-text-color-light);
+    font-style: italic;
+
+    em {
+      color: inherit;
+      font-style: italic;
+    }
+  }
+
+  .links a.btn {
+    border: 1px solid var(--global-divider-color);
+    border-radius: 6px;
+    padding: 0.15rem 0.65rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+
+    &:hover {
+      border-color: var(--global-theme-color);
+    }
+  }
+}
+
+/* Closing contact line on the home page */
+body .social .contact-note {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--global-divider-color);
+  color: var(--global-text-color-light);
+  font-size: 0.95rem;
+  text-align: left;
+
+  a {
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+}
+
+/*******************************************************************************
+ * Headings in Nittany Navy (light mode); dark mode keeps the text colour.
+ * Inline bold and links are left alone so links stay distinguishable.
+ ******************************************************************************/
+
+body h1,
+body h2,
+body h3,
+body .post-header .post-title,
+body .mg-name,
+body .mg-statement,
+body .mg-card h3,
+body .news th,
+body .publications ol.bibliography li .title {
+  color: var(--mg-heading-color);
+}
+
+/* Venue on the left, date right-aligned on the same line */
+body .publications ol.bibliography li .periodical-venue {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+
+  .pub-venue,
+  .pub-date {
+    color: var(--global-text-color-light);
+  }
+
+  .pub-date {
+    margin-left: auto;
+    flex-shrink: 0;
+    font-style: normal;
+    white-space: nowrap;
+  }
+}
+
+/* Badge column sized to the badge, so each paper sits right beside its venue tag */
+@media (min-width: 576px) {
+  body .publications ol.bibliography li > .row {
+    flex-wrap: nowrap;
+
+    > .abbr {
+      flex: 0 0 90px;
+      max-width: 90px;
+      padding-right: 0;
+    }
+
+    > [id] {
+      flex: 1 1 0;
+      min-width: 0;
+      max-width: none;
+    }
+  }
+}

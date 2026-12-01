@@ -4,10 +4,10 @@
 
 title: blank # the website title (if blank, full name will be used instead)
 first_name: Matthew
-middle_name: 
+middle_name:
 last_name: Galles
 contact_note: >
-  Email is the best way to reach me.
+  <a href="mailto:matthew.galles@psu.edu">Email</a> is the best way to reach me.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Matthew Galles: aeroacoustics research on acoustic liners, impedance modeling, and duct acoustics at Penn State.
 footer_text: >
@@ -95,7 +95,7 @@ al_folio:
 # -----------------------------------------------------------------------------
 
 navbar_fixed: true
-footer_fixed: true
+footer_fixed: false
 search_enabled: true
 socials_in_search: true
 posts_in_search: true
@@ -384,7 +384,7 @@ display_categories: ["external-services"] # these categories will be displayed o
 
 scholar:
   last_name: [Galles]
-  first_name: [Matthew, Matt, M.]
+  first_name: [Matthew, Matthew B., Matt, M.]
 
   style: apa
   locale: en
