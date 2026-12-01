@@ -8,9 +8,9 @@ nav_order: 1
 ---
 
 {% comment %}
-  Each section lists the entries in _bibliography/papers.bib whose `category` field matches
-  (journal, peer-reviewed, conference, presentation, report). Sections with no entries are commented out:
-  remove the comment/endcomment around one once it has entries. Entries appear in file order.
+Each section lists the entries in _bibliography/papers.bib whose `category` field matches
+(journal, peer-reviewed, conference, presentation, report). Sections with no entries are commented out:
+remove the comment/endcomment around one once it has entries. Entries appear in file order.
 {% endcomment %}
 
 {% include bib_search.liquid %}
