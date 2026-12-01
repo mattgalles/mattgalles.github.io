@@ -56,12 +56,14 @@
   --mg-badge-bg: rgba(30, 64, 124, 0.09);
   --mg-badge-text: #1e407c;
   --mg-badge-border: rgba(30, 64, 124, 0.2);
+  --mg-heading-color: #1e407c; /* Nittany Navy */
 }
 
 html[data-theme="dark"] {
   --mg-badge-bg: rgba(110, 181, 229, 0.16);
   --mg-badge-text: #96bee6;
   --mg-badge-border: rgba(150, 190, 230, 0.28);
+  --mg-heading-color: var(--global-text-color);
 }
 
 html[data-theme="dark"] {
@@ -261,4 +263,21 @@ body .social .contact-note {
     text-decoration: underline;
     text-underline-offset: 4px;
   }
+}
+
+/*******************************************************************************
+ * Headings in Nittany Navy (light mode); dark mode keeps the text colour.
+ * Inline bold and links are left alone so links stay distinguishable.
+ ******************************************************************************/
+
+body h1,
+body h2,
+body h3,
+body .post-header .post-title,
+body .mg-name,
+body .mg-statement,
+body .mg-card h3,
+body .news th,
+body .publications ol.bibliography li .title {
+  color: var(--mg-heading-color);
 }
