@@ -300,3 +300,22 @@ body .publications ol.bibliography li .periodical-venue {
     white-space: nowrap;
   }
 }
+
+/* Badge column sized to the badge, so each paper sits right beside its venue tag */
+@media (min-width: 576px) {
+  body .publications ol.bibliography li > .row {
+    flex-wrap: nowrap;
+
+    > .abbr {
+      flex: 0 0 124px;
+      max-width: 124px;
+      padding-right: 0;
+    }
+
+    > [id] {
+      flex: 1 1 0;
+      min-width: 0;
+      max-width: none;
+    }
+  }
+}
