@@ -132,6 +132,21 @@
                 <i class="fa-solid fa-moon" id="light-toggle-dark"></i>
                 <i class="fa-solid fa-sun" id="light-toggle-light"></i>
               </button>
+              <script>
+                // Two-way theme switch: each click flips to the opposite of the theme on screen.
+                // Replaces al_folio_core's system -> light -> dark cycle, where one click could
+                // land on the theme already showing. Until the first click the site follows the OS.
+                document.addEventListener(
+                  'click',
+                  function (event) {
+                    if (!event.target.closest || !event.target.closest('#light-toggle')) return;
+                    if (typeof setThemeSetting !== 'function' || typeof determineComputedTheme !== 'function') return;
+                    event.stopPropagation();
+                    setThemeSetting(determineComputedTheme() === 'dark' ? 'light' : 'dark');
+                  },
+                  true
+                );
+              </script>
             </li>
           {% endif %}
         </ul>
