@@ -281,3 +281,22 @@ body .news th,
 body .publications ol.bibliography li .title {
   color: var(--mg-heading-color);
 }
+
+/* Venue on the left, date right-aligned on the same line */
+body .publications ol.bibliography li .periodical-venue {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+
+  .pub-venue,
+  .pub-date {
+    color: var(--global-text-color-light);
+  }
+
+  .pub-date {
+    margin-left: auto;
+    flex-shrink: 0;
+    font-style: normal;
+    white-space: nowrap;
+  }
+}
