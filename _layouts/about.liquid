@@ -7,11 +7,13 @@ layout: default
   Everything is configured in the front matter of _pages/about.md.
 {% endcomment %}
 <style>
-  .mg-profile { margin-top: 0.5rem; }
+  .mg-profile {
+    margin-top: 0.5rem;
+  }
   .mg-banner {
-    height: 200px;
-    border-radius: 12px;
-    background-color: var(--global-theme-color);
+    height: 210px;
+    border-radius: 14px;
+    background-color: #1e407c;
     background-size: cover;
     background-position: center;
   }
@@ -19,9 +21,16 @@ layout: default
     display: flex;
     flex-wrap: wrap;
     align-items: flex-end;
+    justify-content: space-between;
     gap: 0.75rem 1.25rem;
-    margin-top: -56px;
+    margin-top: -58px;
     padding: 0 1.25rem;
+  }
+  .mg-id-main {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 0.75rem 1.25rem;
   }
   .mg-avatar {
     width: 128px;
@@ -37,44 +46,134 @@ layout: default
     font-size: 2rem;
     font-weight: 600;
     line-height: 1.15;
+    letter-spacing: -0.015em;
     color: var(--global-text-color);
   }
-  .mg-role { margin: 0.15rem 0 0.4rem; color: var(--global-text-color-light); }
-  .mg-links { margin: 0.75rem 0 0; }
-  .mg-links .contact-icons { text-align: left; font-size: 1.6rem; }
-  .mg-links .contact-icons a { margin-right: 0.6rem; }
+  .mg-role {
+    margin: 0.2rem 0 0.35rem;
+    color: var(--global-text-color-light);
+  }
+  .mg-links {
+    margin: 0 0 0.35rem auto;
+  }
+  .mg-links .contact-icons {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+    text-align: left;
+    font-size: 1.05rem;
+  }
+  .mg-links .contact-icons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.3rem;
+    height: 2.3rem;
+    margin-right: 0;
+    border-radius: 8px;
+    border: 1px solid var(--global-divider-color);
+    background: var(--global-card-bg-color);
+    color: var(--global-text-color-light);
+    line-height: 1;
+    transition: border-color 150ms ease, color 150ms ease, transform 150ms ease;
+  }
+  .mg-links .contact-icons a i::before {
+    color: inherit;
+  }
+  .mg-links .contact-icons a:hover {
+    border-color: var(--global-theme-color);
+    color: var(--global-theme-color);
+    transform: translateY(-1px);
+    text-decoration: none;
+  }
   .mg-statement {
     font-size: 1.35rem;
-    font-weight: 500;
+    font-weight: 600;
     line-height: 1.35;
-    margin: 1.5rem 0 0.75rem;
+    letter-spacing: -0.01em;
+    max-width: 46ch;
+    margin: 1.75rem 0 0.85rem;
     color: var(--global-text-color);
   }
   .mg-cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 1rem;
-    margin: 1.5rem 0 0.5rem;
+    margin: 1.75rem 0 0.5rem;
   }
   .mg-card {
     border: 1px solid var(--global-divider-color);
-    border-radius: 10px;
+    border-top: 2px solid var(--global-theme-color);
+    border-radius: 12px;
     overflow: hidden;
     background: var(--global-card-bg-color);
     display: flex;
     flex-direction: column;
+    transition: transform 160ms ease, border-color 160ms ease;
   }
-  .mg-card img { width: 100%; height: 130px; object-fit: cover; display: block; }
-  .mg-card-body { padding: 0.9rem 1rem 1rem; }
-  .mg-card h3 { font-size: 1.1rem; font-weight: 600; margin: 0 0 0.3rem; }
-  .mg-card p { font-size: 0.95rem; margin: 0; color: var(--global-text-color); }
-  .mg-card a.mg-more { display: inline-block; margin-top: 0.5rem; font-size: 0.95rem; }
-  .mg-profile h2 { margin-top: 2rem; }
+  .mg-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--global-theme-color);
+  }
+  .mg-card img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    display: block;
+  }
+  .mg-card-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 1rem 1.1rem 1.1rem;
+  }
+  .mg-card h3 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin: 0 0 0.35rem;
+    color: var(--global-text-color);
+  }
+  .mg-card p {
+    font-size: 0.94rem;
+    line-height: 1.55;
+    margin: 0;
+    color: var(--global-text-color-light);
+  }
+  .mg-card a.mg-more {
+    display: inline-block;
+    margin-top: auto;
+    padding-top: 0.85rem;
+    font-size: 0.94rem;
+    font-weight: 500;
+  }
+  .mg-profile h2 {
+    margin-top: 2.25rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+  @media (max-width: 768px) {
+    .mg-links {
+      margin: 0.25rem 0 0 0;
+      width: 100%;
+    }
+  }
   @media (max-width: 576px) {
-    .mg-banner { height: 140px; }
-    .mg-avatar { width: 104px; height: 104px; }
-    .mg-id { margin-top: -48px; padding: 0 0.5rem; }
-    .mg-name { font-size: 1.6rem; }
+    .mg-banner {
+      height: 140px;
+      border-radius: 12px;
+    }
+    .mg-avatar {
+      width: 104px;
+      height: 104px;
+    }
+    .mg-id {
+      margin-top: -48px;
+      padding: 0 0.5rem;
+    }
+    .mg-name {
+      font-size: 1.6rem;
+    }
   }
 </style>
 
@@ -87,30 +186,32 @@ layout: default
   {% endif %}
 
   <header class="mg-id">
-    {% if page.profile and page.profile.image %}
-      <img
-        class="mg-avatar"
-        src="{{ page.profile.image | prepend: '/assets/img/' | relative_url }}"
-        alt="Photo of {{ site.first_name }} {{ site.last_name }}"
-      >
-    {% endif %}
-    <div>
-      <h1 class="mg-name">
-        {% if site.title == 'blank' %}
-          {{ site.first_name }} {% if site.middle_name %}{{ site.middle_name }} {% endif %}{{ site.last_name }}
-        {% else %}
-          {{ site.title }}
-        {% endif %}
-      </h1>
-      {% if page.subtitle %}<p class="mg-role">{{ page.subtitle }}</p>{% endif %}
+    <div class="mg-id-main">
+      {% if page.profile and page.profile.image %}
+        <img
+          class="mg-avatar"
+          src="{{ page.profile.image | prepend: '/assets/img/' | relative_url }}"
+          alt="Photo of {{ site.first_name }} {{ site.last_name }}"
+        >
+      {% endif %}
+      <div>
+        <h1 class="mg-name">
+          {% if site.title == 'blank' %}
+            {{ site.first_name }} {% if site.middle_name %}{{ site.middle_name }} {% endif %}{{ site.last_name }}
+          {% else %}
+            {{ site.title }}
+          {% endif %}
+        </h1>
+        {% if page.subtitle %}<p class="mg-role">{{ page.subtitle }}</p>{% endif %}
+      </div>
     </div>
-  </header>
 
-  {% if page.social %}
-    <div class="mg-links">
-      <div class="contact-icons">{% social_links %}</div>
-    </div>
-  {% endif %}
+    {% if page.social %}
+      <div class="mg-links">
+        <div class="contact-icons">{% social_links %}</div>
+      </div>
+    {% endif %}
+  </header>
 
   <article>
     {% if page.statement %}

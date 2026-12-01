@@ -1,0 +1,166 @@
+/*******************************************************************************
+ * Themes (local override of al_folio_core _sass/_themes.scss)
+ * Unified Penn State Nittany Navy (light) & Pugh Blue (dark) palette,
+ * non-jarring theme-matched footer, and site-wide navbar/heading polish.
+ ******************************************************************************/
+
+:root {
+  color-scheme: light;
+  --global-bg-color: #ffffff;
+  --global-code-bg-color: rgba(30, 64, 124, 0.06);
+  --global-text-color: #0f172a;
+  --global-text-color-light: #556275;
+  --global-theme-color: #1e407c;
+  --global-hover-color: #0e6ba8;
+  --global-hover-text-color: #ffffff;
+  --global-footer-bg-color: #f8fafc;
+  --global-footer-text-color: #556275;
+  --global-footer-link-color: #1e407c;
+  --global-distill-app-color: #556275;
+  --global-divider-color: rgba(30, 64, 124, 0.13);
+  --global-card-bg-color: #f8fafc;
+  --global-highlight-color: #b71c1c;
+  --global-back-to-top-bg-color: rgba(15, 23, 42, 0.45);
+  --global-back-to-top-text-color: #ffffff;
+
+  --global-newsletter-bg-color: #ffffff;
+  --global-newsletter-text-color: #0f172a;
+
+  --global-tip-block: #42b983;
+  --global-tip-block-bg: #e2f5ec;
+  --global-tip-block-text: #215d42;
+  --global-tip-block-title: #359469;
+  --global-warning-block: #e7c000;
+  --global-warning-block-bg: #fff8d8;
+  --global-warning-block-text: #6b5900;
+  --global-warning-block-title: #b29400;
+  --global-danger-block: #c00;
+  --global-danger-block-bg: #ffe0e0;
+  --global-danger-block-text: #600;
+  --global-danger-block-title: #c00;
+
+  #light-toggle-system {
+    display: inline-block;
+  }
+
+  #light-toggle-dark {
+    display: none;
+  }
+
+  #light-toggle-light {
+    display: none;
+  }
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --global-bg-color: #14171c;
+  --global-code-bg-color: #1e242d;
+  --global-text-color: #edf1f7;
+  --global-text-color-light: #98a4b5;
+  --global-theme-color: #6eb5e5;
+  --global-hover-color: #96bee6;
+  --global-hover-text-color: #ffffff;
+  --global-footer-bg-color: #101318;
+  --global-footer-text-color: #8c98a9;
+  --global-footer-link-color: #edf1f7;
+  --global-distill-app-color: #edf1f7;
+  --global-divider-color: rgba(150, 190, 230, 0.14);
+  --global-card-bg-color: #1b2028;
+  --global-highlight-color: #b71c1c;
+  --global-back-to-top-bg-color: rgba(150, 190, 230, 0.25);
+  --global-back-to-top-text-color: #edf1f7;
+
+  --global-newsletter-bg-color: #1b2028;
+  --global-newsletter-text-color: #edf1f7;
+
+  --global-tip-block: #42b983;
+  --global-tip-block-bg: #215d42;
+  --global-tip-block-text: #beffe2;
+  --global-tip-block-title: #e2f5ec;
+  --global-warning-block: #e7c000;
+  --global-warning-block-bg: #6b5900;
+  --global-warning-block-text: #fff2af;
+  --global-warning-block-title: #fff8d8;
+  --global-danger-block: #c00;
+  --global-danger-block-bg: #600;
+  --global-danger-block-text: #ffb9b9;
+  --global-danger-block-title: #ffe0e0;
+}
+
+html[data-theme-setting="dark"] {
+  #light-toggle-system {
+    display: none;
+  }
+
+  #light-toggle-dark {
+    display: inline-block;
+  }
+
+  #light-toggle-light {
+    display: none;
+  }
+}
+
+html[data-theme-setting="light"] {
+  #light-toggle-system {
+    display: none;
+  }
+
+  #light-toggle-dark {
+    display: none;
+  }
+
+  #light-toggle-light {
+    display: inline-block;
+  }
+}
+
+/*******************************************************************************
+ * Site-wide layout polish
+ ******************************************************************************/
+
+/* Align navbar width to main content grid and use frosted translucency */
+nav.navbar.navbar-light {
+  opacity: 1;
+  background-color: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+html[data-theme="dark"] nav.navbar.navbar-light {
+  background-color: rgba(20, 23, 28, 0.84);
+}
+
+nav.navbar > .container {
+  max-width: var(--max-content-width, 930px);
+}
+
+/* Harmonize subpage H1 weight with the homepage .mg-name heading */
+.post-header .post-title {
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+/* Subtle static footer styling */
+footer.sticky-bottom {
+  background-color: var(--global-footer-bg-color);
+  border-top: 1px solid var(--global-divider-color);
+  color: var(--global-footer-text-color);
+  padding: 0.85rem 0;
+  font-size: 0.75rem;
+}
+
+footer.sticky-bottom .container {
+  max-width: var(--max-content-width, 930px);
+  color: var(--global-footer-text-color);
+}
+
+footer.sticky-bottom a {
+  color: var(--global-footer-link-color);
+}
+
+footer.sticky-bottom a:hover {
+  color: var(--global-theme-color);
+  text-decoration: none;
+}

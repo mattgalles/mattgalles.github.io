@@ -7,7 +7,7 @@ first_name: Matthew
 middle_name: 
 last_name: Galles
 contact_note: >
-  Email is the best way to reach me.
+  <a href="mailto:matthew.galles@psu.edu">Email</a> is the best way to reach me.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Matthew Galles: aeroacoustics research on acoustic liners, impedance modeling, and duct acoustics at Penn State.
 footer_text: >
@@ -95,7 +95,7 @@ al_folio:
 # -----------------------------------------------------------------------------
 
 navbar_fixed: true
-footer_fixed: true
+footer_fixed: false
 search_enabled: true
 socials_in_search: true
 posts_in_search: true
