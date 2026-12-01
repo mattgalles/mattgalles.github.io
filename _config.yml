@@ -4,7 +4,7 @@
 
 title: blank # the website title (if blank, full name will be used instead)
 first_name: Matthew
-middle_name: 
+middle_name:
 last_name: Galles
 contact_note: >
   <a href="mailto:matthew.galles@psu.edu">Email</a> is the best way to reach me.
@@ -384,7 +384,7 @@ display_categories: ["external-services"] # these categories will be displayed o
 
 scholar:
   last_name: [Galles]
-  first_name: [Matthew, Matt, M.]
+  first_name: [Matthew, Matthew B., Matt, M.]
 
   style: apa
   locale: en

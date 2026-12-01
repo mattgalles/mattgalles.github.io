@@ -52,6 +52,18 @@
   }
 }
 
+:root {
+  --mg-badge-bg: rgba(30, 64, 124, 0.09);
+  --mg-badge-text: #1e407c;
+  --mg-badge-border: rgba(30, 64, 124, 0.2);
+}
+
+html[data-theme="dark"] {
+  --mg-badge-bg: rgba(110, 181, 229, 0.16);
+  --mg-badge-text: #96bee6;
+  --mg-badge-border: rgba(150, 190, 230, 0.28);
+}
+
 html[data-theme="dark"] {
   color-scheme: dark;
   --global-bg-color: #14171c;
@@ -163,4 +175,90 @@ footer.sticky-bottom a {
 footer.sticky-bottom a:hover {
   color: var(--global-theme-color);
   text-decoration: none;
+}
+
+/*******************************************************************************
+ * Publication list polish (home page and /publications/)
+ * The `body` prefix outranks al_folio_core's _publications.scss, which loads later.
+ ******************************************************************************/
+
+body .publications ol.bibliography li {
+  margin-bottom: 0;
+  padding: 1rem 0;
+
+  & + li {
+    border-top: 1px solid var(--global-divider-color);
+  }
+
+  .abbr abbr.badge {
+    max-width: max-content; /* Tailwind's layered w-100 beats width: auto */
+    padding: 0.2rem 0.6rem;
+    border: 1px solid var(--mg-badge-border);
+    border-radius: 6px !important;
+    background-color: var(--mg-badge-bg);
+    color: var(--mg-badge-text) !important;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+
+    a {
+      color: inherit;
+    }
+  }
+
+  .title {
+    font-weight: 500;
+    font-size: 1.05rem;
+    line-height: 1.35;
+    margin-bottom: 0.2rem;
+  }
+
+  .author {
+    color: var(--global-text-color-light);
+
+    > em {
+      color: var(--global-text-color);
+      border-bottom: 0;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+  }
+
+  .periodical {
+    color: var(--global-text-color-light);
+    font-style: italic;
+
+    em {
+      color: inherit;
+      font-style: italic;
+    }
+  }
+
+  .links a.btn {
+    border: 1px solid var(--global-divider-color);
+    border-radius: 6px;
+    padding: 0.15rem 0.65rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+
+    &:hover {
+      border-color: var(--global-theme-color);
+    }
+  }
+}
+
+/* Closing contact line on the home page */
+body .social .contact-note {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--global-divider-color);
+  color: var(--global-text-color-light);
+  font-size: 0.95rem;
+  text-align: left;
+
+  a {
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
 }

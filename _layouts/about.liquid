@@ -76,7 +76,10 @@ layout: default
     background: var(--global-card-bg-color);
     color: var(--global-text-color-light);
     line-height: 1;
-    transition: border-color 150ms ease, color 150ms ease, transform 150ms ease;
+    transition:
+      border-color 150ms ease,
+      color 150ms ease,
+      transform 150ms ease;
   }
   .mg-links .contact-icons a i::before {
     color: inherit;
@@ -110,7 +113,9 @@ layout: default
     background: var(--global-card-bg-color);
     display: flex;
     flex-direction: column;
-    transition: transform 160ms ease, border-color 160ms ease;
+    transition:
+      transform 160ms ease,
+      border-color 160ms ease;
   }
   .mg-card:hover {
     transform: translateY(-2px);
@@ -180,7 +185,12 @@ layout: default
 <div class="post mg-profile">
   {% if page.banner %}
     {% assign banner_path = page.banner | prepend: '/assets/img/' | relative_url %}
-    <div class="mg-banner" style="background-image: url('{{ banner_path }}')" role="img" aria-label="{{ page.banner_alt | default: 'Banner image' }}"></div>
+    <div
+      class="mg-banner"
+      style="background-image: url('{{ banner_path }}')"
+      role="img"
+      aria-label="{{ page.banner_alt | default: 'Banner image' }}"
+    ></div>
   {% else %}
     <div class="mg-banner" aria-hidden="true"></div>
   {% endif %}
@@ -197,12 +207,16 @@ layout: default
       <div>
         <h1 class="mg-name">
           {% if site.title == 'blank' %}
-            {{ site.first_name }} {% if site.middle_name %}{{ site.middle_name }} {% endif %}{{ site.last_name }}
+            {{ site.first_name }}
+            {% if site.middle_name %}{{ site.middle_name }} {% endif -%}
+            {{- site.last_name }}
           {% else %}
             {{ site.title }}
           {% endif %}
         </h1>
-        {% if page.subtitle %}<p class="mg-role">{{ page.subtitle }}</p>{% endif %}
+        {% if page.subtitle %}
+          <p class="mg-role">{{ page.subtitle }}</p>
+        {% endif %}
       </div>
     </div>
 
