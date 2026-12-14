@@ -221,7 +221,12 @@ layout: default
 
     {% if page.social %}
       <div class="mg-links">
-        <div class="contact-icons">{% social_links %}</div>
+        <div class="contact-icons">
+          <a class="js-email" data-user="matthew.galles" data-domain="psu.edu" title="Email" aria-label="Email"
+            ><i class="fa-solid fa-envelope" aria-hidden="true"></i
+          ></a>
+          {% social_links %}
+        </div>
       </div>
     {% endif %}
   </header>
@@ -275,6 +280,15 @@ layout: default
       <div class="social">
         <div class="contact-note">{{ site.contact_note }}</div>
       </div>
+      <script>
+        // The address is not in the HTML (it reads "name [at] domain"), so simple scrapers
+        // can't harvest it; this turns each .js-email into a normal mailto link for visitors.
+        document.querySelectorAll('.js-email').forEach(function (a) {
+          var address = a.dataset.user + '@' + a.dataset.domain;
+          a.href = 'mailto:' + address;
+          if (!a.children.length) a.textContent = address; // text links show the address; the icon keeps its envelope
+        });
+      </script>
     {% endif %}
   </article>
 </div>

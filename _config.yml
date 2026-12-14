@@ -7,7 +7,7 @@ first_name: Matthew
 middle_name:
 last_name: Galles
 contact_note: >
-  <a href="mailto:matthew.galles@psu.edu">Email</a> is the best way to reach me.
+  Email is the best way to reach me: <a class="js-email" data-user="matthew.galles" data-domain="psu.edu">matthew.galles [at] psu.edu</a>
 description: >- # ">-" folds the lines below into one and drops the trailing newline (keeps the meta tags and JSON-LD valid)
   Matthew Galles: aeroacoustics research on acoustic liners, impedance modeling, and duct acoustics at Penn State.
 footer_text: >
@@ -257,6 +257,8 @@ exclude:
   - purgecss.config.js
   - README.md
   - readme_preview/
+  - requirements.txt
+  - test/
   - gems/
   - migrations/
   - vendor

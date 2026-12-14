@@ -1,7 +1,9 @@
 # Social and contact links shown as icons under your name on the home page.
 # The order here is the order they appear.
 # More options: https://github.com/george-gca/jekyll-socials
-email: matthew.galles@psu.edu
+# No `email:` entry on purpose: the theme would print the address in plain text (icon) and
+# lightly encoded (search box). The envelope icon is drawn in _layouts/about.liquid instead,
+# with the address split so scrapers can't read it.
 scholar_userid: N731IWUAAAAJ
 orcid_id: 0000-0002-4566-8560
 linkedin_username: matthewgalles
