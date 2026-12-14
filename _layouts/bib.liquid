@@ -285,7 +285,13 @@
       {% endif %}
       {% comment %} Site customization: NASA Technical Reports Server record (bib field: ntrs = {document ID}) {% endcomment %}
       {% if entry.ntrs %}
-        <a href="https://ntrs.nasa.gov/citations/{{ entry.ntrs }}" class="btn btn-sm z-depth-0" role="button">NTRS</a>
+        <a href="https://ntrs.nasa.gov/citations/{{ entry.ntrs }}" class="btn btn-sm z-depth-0" role="button"
+          >NTRS{% if entry.ntrs_presentation %} Paper{% endif -%}
+        </a>
+      {% endif %}
+      {% comment %} Site customization: NTRS record of the talk given for this paper (bib field: ntrs_presentation = {document ID}) {% endcomment %}
+      {% if entry.ntrs_presentation %}
+        <a href="https://ntrs.nasa.gov/citations/{{ entry.ntrs_presentation }}" class="btn btn-sm z-depth-0" role="button">NTRS Presentation</a>
       {% endif %}
     </div>
     {% if site.enable_publication_badges %}
