@@ -7,8 +7,8 @@ subtitle: Assistant Research Professor, Penn State
 # Banner across the top: any image in assets/img/ (wide, ~1200×280 or larger).
 # Swap in your own photo later, e.g. banner: chamber.jpg
 banner: banner-mode.svg
-banner_alt: Pressure field of the (4,2) spinning mode in a hard-walled lined duct
-banner_caption: (4,2) spinning mode, hard-walled duct
+banner_alt: Snapshot of the acoustic pressure across a duct for the (4,2) mode, hard-walled eigenvalue
+banner_caption: (4,2) duct mode, cross-section
 
 profile:
   image: headshot.jpg
