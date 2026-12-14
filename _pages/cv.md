@@ -126,6 +126,7 @@ nav_order: 2
 <h3>Professional Service</h3>
 
 <ul class="cv-list">
+  <li class="cv-row"><span>Abstract reviewer, Aeroacoustics technical discipline, AIAA AVIATION Forum</span><span>2027</span></li>
   <li class="cv-row"><span>Session chair, AA-15 Duct Acoustics II, AIAA/CEAS Aeroacoustics Conference, Brussels</span><span>2026</span></li>
   <li class="cv-row"><span>Session co-chair, 3aNS "Sounds of Freedom," 190th Meeting of the Acoustical Society of America, Philadelphia</span><span>2026</span></li>
   <li class="cv-row"><span>AIAA Hampton Roads Section: Council Member, Chair Emeritus, Chair, Vice Chair, Treasurer</span><span>2021 – 2025</span></li>
