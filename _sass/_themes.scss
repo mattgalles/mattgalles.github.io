@@ -39,12 +39,25 @@
   --global-danger-block-text: #600;
   --global-danger-block-title: #c00;
 
+  /* The button is a two-way switch (see _includes/header.liquid), so it always shows
+     the icon of the theme on screen; the "system" icon is never used. Before the
+     first click the setting is "system", so pick the icon from the computed theme. */
   #light-toggle-system {
-    display: inline-block;
+    display: none;
   }
 
   #light-toggle-dark {
     display: none;
+  }
+
+  #light-toggle-light {
+    display: inline-block;
+  }
+}
+
+html[data-theme-setting="system"][data-theme="dark"] {
+  #light-toggle-dark {
+    display: inline-block;
   }
 
   #light-toggle-light {
