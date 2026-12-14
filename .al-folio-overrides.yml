@@ -20,14 +20,14 @@ overrides:
     gem_version: 1.0.15
     upstream_path: _layouts/about.liquid
     upstream_sha256: 2c28eb83b71fe65f252202c11f0b4a19a9b6f1faccdc870b4f91c4ea51d0c6f1
-    local_sha256: ff5c900437a6a7fd8b1799858b640ff8331672e80e954b0843f21a8b324d3c8b
-    acknowledged_at: "2026-11-30"
+    local_sha256: 11bb2c06a3ee36ed983f177146d7c76675746e1a76a9e3b7114a25216d5c8686
+    acknowledged_at: "2026-12-14"
   _sass/_themes.scss:
     owner: al_folio_core
     gem_version: 1.0.15
     upstream_path: _sass/_themes.scss
     upstream_sha256: b581e43dcfbf21c14f388e2b585474c886fad62f6b5a0444f7832e7f69745f1f
-    local_sha256: a0511e989b503140a354e9030680daf73ac5997243f009c8b741a22ea6c30a04
+    local_sha256: a7728e506b21063c37e344252e452fac3b6095721ad237a8db80b33a04e5e55e
     acknowledged_at: "2026-12-14"
   _sass/_variables.scss:
     owner: al_folio_core

@@ -3,7 +3,7 @@ layout: default
 ---
 {% comment %}
   Custom home page layout (overrides the al-folio theme's about layout).
-  Banner + overlapping headshot + profile links + statement + cards.
+  Banner + overlapping headshot + profile links + statement + bio + cards.
   Everything is configured in the front matter of _pages/about.md.
 {% endcomment %}
 <style>
@@ -15,7 +15,20 @@ layout: default
     border-radius: 14px;
     background-color: #1e407c;
     background-size: cover;
-    background-position: center;
+    background-position: right center;
+    position: relative;
+  }
+  .mg-banner-caption {
+    position: absolute;
+    right: 262px; /* just left of the duct circle, which sits 248px in from the right edge */
+    bottom: 0.75rem;
+    text-align: right;
+    margin: 0;
+    font-size: 0.72rem;
+    color: rgba(237, 241, 247, 0.72);
+  }
+  .mg-bio {
+    max-width: 40rem;
   }
   .mg-id {
     display: flex;
@@ -25,6 +38,8 @@ layout: default
     gap: 0.75rem 1.25rem;
     margin-top: -58px;
     padding: 0 1.25rem;
+    position: relative;
+    z-index: 1;
   }
   .mg-id-main {
     display: flex;
@@ -105,49 +120,27 @@ layout: default
     margin: 1.75rem 0 0.5rem;
   }
   .mg-card {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 1.1rem 1.05rem;
     border: 1px solid var(--global-divider-color);
-    border-top: 2px solid var(--global-theme-color);
-    border-radius: 12px;
-    overflow: hidden;
+    border-radius: 10px;
     background: var(--global-card-bg-color);
-    display: flex;
-    flex-direction: column;
-    transition:
-      transform 160ms ease,
-      border-color 160ms ease;
-  }
-  .mg-card:hover {
-    transform: translateY(-2px);
-    border-color: var(--global-theme-color);
-  }
-  .mg-card img {
-    width: 100%;
-    height: 130px;
-    object-fit: cover;
-    display: block;
-  }
-  .mg-card-body {
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-    padding: 1rem 1.1rem 1.1rem;
   }
   .mg-card h3 {
+    margin: 0 0 0.35rem;
     font-size: 1.05rem;
     font-weight: 600;
-    margin: 0 0 0.35rem;
-    color: var(--global-text-color);
   }
   .mg-card p {
+    margin: 0;
     font-size: 0.94rem;
     line-height: 1.55;
-    margin: 0;
     color: var(--global-text-color-light);
   }
-  .mg-card a.mg-more {
-    display: inline-block;
+  .mg-card a {
     margin-top: auto;
-    padding-top: 0.85rem;
+    padding-top: 0.8rem;
     font-size: 0.94rem;
     font-weight: 500;
   }
@@ -163,6 +156,9 @@ layout: default
     }
   }
   @media (max-width: 576px) {
+    .mg-banner-caption {
+      display: none;
+    }
     .mg-banner {
       height: 140px;
       border-radius: 12px;
@@ -189,7 +185,11 @@ layout: default
       style="background-image: url('{{ banner_path }}')"
       role="img"
       aria-label="{{ page.banner_alt | default: 'Banner image' }}"
-    ></div>
+    >
+      {% if page.banner_caption %}
+        <p class="mg-banner-caption">{{ page.banner_caption }}</p>
+      {% endif %}
+    </div>
   {% else %}
     <div class="mg-banner" aria-hidden="true"></div>
   {% endif %}
@@ -231,22 +231,17 @@ layout: default
       <p class="mg-statement">{{ page.statement }}</p>
     {% endif %}
 
-    <div class="clearfix">{{ content }}</div>
+    <div class="clearfix mg-bio">{{ content }}</div>
 
     {% if page.cards %}
       <div class="mg-cards">
         {% for card in page.cards %}
           <div class="mg-card">
-            {% if card.image %}
-              <img src="{{ card.image | prepend: '/assets/img/' | relative_url }}" alt="{{ card.image_alt | default: card.title }}" loading="lazy">
-            {% endif %}
-            <div class="mg-card-body">
-              <h3>{{ card.title }}</h3>
-              <p>{{ card.text }}</p>
-              {% if card.url %}
-                <a class="mg-more" href="{{ card.url | relative_url }}">{{ card.link_text | default: 'Read more' }} →</a>
-              {% endif %}
-            </div>
+            <h3>{{ card.title }}</h3>
+            <p>{{ card.text }}</p>
+            {% if card.url -%}
+              <a href="{{ card.url | relative_url }}">{{ card.link_text }}</a>
+            {%- endif %}
           </div>
         {% endfor %}
       </div>

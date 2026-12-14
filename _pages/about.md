@@ -2,12 +2,13 @@
 layout: about
 title: About
 permalink: /
-subtitle: Assistant Research Professor · Penn State
+subtitle: Assistant Research Professor, Penn State
 
 # Banner across the top: any image in assets/img/ (wide, ~1200×280 or larger).
 # Swap in your own photo later, e.g. banner: chamber.jpg
 banner: banner-mode.svg
-banner_alt: Pressure field of a spinning duct mode
+banner_alt: Pressure field of the (4,2) spinning mode in a hard-walled lined duct
+banner_caption: (4,2) spinning mode, hard-walled duct
 
 profile:
   image: headshot.jpg
@@ -21,19 +22,19 @@ cards:
     link_text: Publications
   - title: Teaching & mentoring
     text: Guest lectures in AERSP 511 on turbomachinery noise; mentoring undergraduate researchers.
-    url: /cv/
-    link_text: CV
+    url: /cv/#teaching
+    link_text: Teaching on the CV
   - title: Service
     text: Session chairing at AIAA/CEAS Aeroacoustics and ASA meetings; AIAA Hampton Roads Section leadership.
-    url: /cv/
-    link_text: CV
+    url: /cv/#service
+    link_text: Service on the CV
 
 selected_papers: true # papers marked selected = {true} in _bibliography/papers.bib
 social: true
 
 announcements:
   enabled: true
-  scrollable: true
+  scrollable: false
   limit: 5
 
 latest_posts:

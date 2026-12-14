@@ -47,11 +47,11 @@ function eigenvalue(order, radialOrder) {
 }
 
 const alpha = eigenvalue(m, n);
-const cx = 915;
+const cx = 1000;
 const cy = 140;
-const R_inner = 212;
-const R_outer = 228;
-const step = 10.5;
+const R_inner = 122;
+const R_outer = 131;
+const step = 6;
 const phase = -0.18;
 
 const field = (r, theta) => besselJ(m, (alpha * r) / R_inner) * Math.cos(m * theta + phase);
@@ -61,20 +61,35 @@ let peak = 0;
 for (let r = 0; r <= R_inner; r += 0.5) peak = Math.max(peak, Math.abs(besselJ(m, (alpha * r) / R_inner)));
 
 let dots = "";
-for (let x = 698; x <= 1134; x += step) {
-  for (let y = 2; y <= 278; y += step) {
+for (let x = cx - R_inner; x <= cx + R_inner; x += step) {
+  for (let y = cy - R_inner; y <= cy + R_inner; y += step) {
     const dx = x - cx;
     const dy = y - cy;
     const r = Math.hypot(dx, dy);
-    if (r > R_inner - 5) continue;
+    if (r > R_inner - 3) continue;
     const val = field(r, Math.atan2(dy, dx));
     const mag = Math.min(1, Math.abs(val) / peak);
     if (mag < 0.12) continue;
-    const rad = (0.65 + Math.pow(mag, 0.92) * 2.9).toFixed(2);
+    const rad = (0.5 + Math.pow(mag, 0.92) * 2.3).toFixed(2);
     const fill = val >= 0 ? "#FFFFFF" : "#8DC2EB";
-    const op = (0.35 + mag * 0.65).toFixed(2);
+    const op = (0.5 + mag * 0.5).toFixed(2);
     dots += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${rad}" fill="${fill}" opacity="${op}"/>`;
   }
+}
+
+// Nodal lines: radii where cos(m*theta + phase) = 0 and circles where J_m(alpha r / R) = 0.
+let nodes = "";
+if (m > 0) {
+  for (let k = 0; k < 2 * m; k++) {
+    const th = (Math.PI / 2 + k * Math.PI - phase) / m;
+    nodes += `<line x1="${cx}" y1="${cy}" x2="${(cx + R_inner * Math.cos(th)).toFixed(1)}" y2="${(cy + R_inner * Math.sin(th)).toFixed(1)}"/>`;
+  }
+}
+let prevJ = besselJ(m, 0.3);
+for (let x = 0.35; x < alpha; x += 0.01) {
+  const cur = besselJ(m, x);
+  if (prevJ * cur < 0) nodes += `<circle cx="${cx}" cy="${cy}" r="${((x / alpha) * R_inner).toFixed(1)}"/>`;
+  prevJ = cur;
 }
 
 // Axial pressure waves, attenuating as they pass over the liner.
@@ -82,8 +97,8 @@ let waves = "";
 [52, 96, 140, 184, 228].forEach((baseY, idx) => {
   const amp0 = idx === 2 ? 12 : idx === 1 || idx === 3 ? 9 : 6;
   let d = "";
-  for (let x = 24; x <= 680; x += 8) {
-    const t = (x - 24) / 656;
+  for (let x = 24; x <= 820; x += 8) {
+    const t = (x - 24) / 796;
     const env = Math.exp(-1.9 * t) * Math.sin(Math.PI * Math.min(1, t * 4));
     const y = baseY + amp0 * env * Math.sin(0.052 * x + idx * 0.85);
     d += `${x === 24 ? "M" : "L"}${x} ${y.toFixed(1)} `;
@@ -103,7 +118,7 @@ for (let x = 48; x <= 640; x += 18) {
 
 // Radial ticks around the liner annulus.
 let ticks = "";
-for (let deg = 0; deg < 360; deg += 7.5) {
+for (let deg = 0; deg < 360; deg += 6) {
   const a = (deg * Math.PI) / 180;
   const p = (rr) => [(cx + rr * Math.cos(a)).toFixed(1), (cy + rr * Math.sin(a)).toFixed(1)];
   const [x1, y1] = p(R_inner);
@@ -132,11 +147,9 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" pres
     </linearGradient>
   </defs>
   <rect width="1200" height="280" fill="url(#psuBg)"/>
-  <rect width="1200" height="280" fill="url(#modeGlow)"/>
   <g>${linerDots}</g>
   <g>${waves}</g>
-  <line x1="${cx - R_outer}" y1="${cy}" x2="${cx + R_outer}" y2="${cy}" stroke="#96BEE6" stroke-width="0.7" opacity="0.16" stroke-dasharray="4 6"/>
-  <line x1="${cx}" y1="0" x2="${cx}" y2="280" stroke="#96BEE6" stroke-width="0.7" opacity="0.16" stroke-dasharray="4 6"/>
+  <g fill="none" stroke="#96BEE6" stroke-width="0.8" opacity="0.4">${nodes}</g>
   <g>${ticks}</g>
   <circle cx="${cx}" cy="${cy}" r="${R_inner}" fill="none" stroke="#96BEE6" stroke-width="1.4" opacity="0.7"/>
   <circle cx="${cx}" cy="${cy}" r="${R_outer}" fill="none" stroke="#96BEE6" stroke-width="1" opacity="0.32"/>

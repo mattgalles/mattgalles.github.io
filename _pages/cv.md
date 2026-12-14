@@ -97,7 +97,7 @@ nav_order: 2
   </ul>
 </div>
 
-<h3>Teaching</h3>
+<h3 id="teaching">Teaching</h3>
 
 <div class="cv-entry">
   <div class="cv-row"><span class="cv-title">Guest Lecturer, AERSP 511: Aerodynamically Induced Noise</span><span>Spring 2026</span></div>
@@ -123,7 +123,7 @@ nav_order: 2
   <li class="cv-row"><span>NASA Langley summer intern project on how geometry variability in 3D-printed test articles affects acoustic impedance.</span><span></span></li>
 </ul>
 
-<h3>Professional Service</h3>
+<h3 id="service">Professional Service</h3>
 
 <ul class="cv-list">
   <li class="cv-row"><span>Abstract reviewer, Aeroacoustics technical discipline, AIAA AVIATION Forum</span><span>2027</span></li>

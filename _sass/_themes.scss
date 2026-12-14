@@ -332,3 +332,59 @@ body .publications ol.bibliography li .periodical-venue {
     }
   }
 }
+
+/*******************************************************************************
+ * Middle option: Roboto at a reading weight, one heading scale, list polish
+ ******************************************************************************/
+
+/* Roboto Light (300) is too thin for body text, especially in dark mode */
+body {
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+/* One heading scale everywhere: page title, section, subsection */
+body .post-header .post-title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+body .post h2,
+body .publications h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin: 2.75rem 0 0.75rem;
+}
+
+body .cv h3 {
+  scroll-margin-top: 5rem; /* clear the fixed navbar when linked to as /cv/#teaching */
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  text-transform: none;
+}
+
+body .post-description {
+  font-size: 0.95rem;
+  color: var(--global-text-color-light);
+}
+
+/* Your name in author lists: weight, not an underline that looks like a link */
+body .publications ol.bibliography li .author > em {
+  font-style: normal;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+body .publications ol.bibliography li .title {
+  font-weight: 600;
+}
+
+body .bibsearch-form-input {
+  border: 1px solid var(--global-divider-color);
+  border-radius: 6px;
+  background: var(--global-bg-color);
+  color: var(--global-text-color);
+}
