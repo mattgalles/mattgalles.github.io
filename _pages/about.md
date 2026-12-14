@@ -8,7 +8,7 @@ subtitle: Assistant Research Professor, Penn State
 # Swap in your own photo later, e.g. banner: chamber.jpg
 banner: banner-mode.svg
 banner_alt: Snapshot of the acoustic pressure across a duct for the (4,2) mode, hard-walled eigenvalue
-banner_caption: (4,2) duct mode, cross-section
+banner_caption: (4,2) duct mode
 
 profile:
   image: headshot.jpg
