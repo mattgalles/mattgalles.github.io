@@ -77,6 +77,7 @@ nav_order: 2
   <div class="cv-row"><span class="cv-org">The Pennsylvania State University</span><span>University Park, PA</span></div>
   <ul>
     <li>Advisor: Dr. Eric Greenwood</li>
+    <li>Selected in 2023 for NASA Langley's Advanced Degree Program to pursue the doctorate while a Research Aerospace Engineer.</li>
   </ul>
 </div>
 
