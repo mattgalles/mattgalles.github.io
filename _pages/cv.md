@@ -123,10 +123,20 @@ nav_order: 2
   <li class="cv-row"><span>NASA Langley summer intern project on how geometry variability in 3D-printed test articles affects acoustic impedance.</span><span></span></li>
 </ul>
 
+<h3 id="honors">Honors and Awards</h3>
+
+<ul class="cv-list">
+  <li class="cv-row"><span>Invited speaker, structured session "Porous Materials and Microperforated Panels," Acoustics '27, Brussels</span><span>2026</span></li>
+  <li class="cv-row"><span>AIAA Outstanding Section Award, Third Place, Very Large Sections: Hampton Roads Section, as Section Chair</span><span>2024</span></li>
+  <li class="cv-row"><span>Superior Accomplishment Award, Structural Acoustics Branch, NASA Langley Research Center</span><span>2022</span></li>
+</ul>
+
 <h3 id="service">Professional Service</h3>
 
 <ul class="cv-list">
+  <li class="cv-row"><span>Journal manuscript reviewer: AIAA Journal, International Journal of Aeroacoustics, Noise Control Engineering Journal</span><span>2021 – 2026</span></li>
   <li class="cv-row"><span>Abstract reviewer, Aeroacoustics technical discipline, AIAA AVIATION Forum</span><span>2027</span></li>
+  <li class="cv-row"><span>Abstract reviewer, duct acoustics, AIAA/CEAS Aeroacoustics Conference, Brussels</span><span>2026</span></li>
   <li class="cv-row"><span>Session chair, AA-15 Duct Acoustics II, AIAA/CEAS Aeroacoustics Conference, Brussels</span><span>2026</span></li>
   <li class="cv-row"><span>Session co-chair, 3aNS "Sounds of Freedom," 190th Meeting of the Acoustical Society of America, Philadelphia</span><span>2026</span></li>
   <li class="cv-row"><span>AIAA Hampton Roads Section: Council Member, Chair Emeritus, Chair, Vice Chair, Treasurer</span><span>2021 – 2025</span></li>
